@@ -10,4 +10,6 @@ I tried to provide my project structure to ChatGPT and tried to consume each fil
 
 ### Also tried to provide full html page but it contains more that 2048 token that are avaialbe for ChatGPT to proccess and it idea also failed.
 
+### Worth to note that it also loses in context after page refreshing. I suppose session refreshes at this time. And ChatGPT is not able to retreive data from its own conversation since it published in interntet to which it has no access and marked as "external" and "new" source of information.
+
 
